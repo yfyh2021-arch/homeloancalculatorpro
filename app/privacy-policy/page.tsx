@@ -22,7 +22,6 @@ export default function PrivacyPolicy() {
       <h2>10. Third-party links</h2><p>Our pages may link to third-party websites, including government, data, and advertising services. We are not responsible for their content, security, or privacy practices. Review their policies before providing information.</p>
       <h2>11. Changes to this policy</h2><p>We may update this policy as the website, advertising services, or legal requirements change. The “Last updated” date at the top indicates the latest revision. Material changes will be reflected on this page.</p>
       <h2>12. Contact</h2><p>For privacy questions or requests, please visit our <a href="/contact/">Contact page</a>.</p>
-      <p className="legal-note">Important: This page is a general website privacy disclosure template, not legal advice. Before launch, confirm that the described analytics, advertising, cookies, consent platform, retention practices, and contact details match the services actually configured on your website. Obtain legal review for the jurisdictions you serve.</p>
     </article>
   </main>;
 }
