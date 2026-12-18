@@ -1,0 +1,4 @@
+import Link from "next/link";
+import { states } from "@/lib/states";
+export const metadata={alternates:{canonical:"/states/"},title:"Mortgage Calculators by State | US Mortgage Calculator",description:"Choose your state to estimate mortgage payments, property taxes, homeowners insurance, and HOA costs."};
+export default function StatesIndex(){return <main className="container"><nav className="breadcrumbs"><Link href="/">Home</Link><span>/</span><span>State calculators</span></nav><header className="state-hero"><p className="eyebrow">All 50 states</p><h1>Mortgage Calculators by State</h1><p className="lead">Choose a state to estimate your monthly mortgage payment and review local homeownership cost considerations.</p></header><div className="state-links directory">{states.map(s=><Link key={s.slug} href={`/states/${s.slug}/`}>{s.name} ({s.abbr})</Link>)}</div></main>}
