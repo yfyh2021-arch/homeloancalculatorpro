@@ -1,18 +1,19 @@
-# 依赖
+# Dependencies
 node_modules/
 
-# 构建产物
+# Build output
 .next/
 out/
 dist/
 build/
 
-# 环境变量
-.env.local
+# Environment variables and secrets
+.env*
+!.env.example
 
-# 日志
+# Logs
 *.log
 
-# 系统文件
+# OS files
 .DS_Store
 Thumbs.db

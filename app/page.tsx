@@ -7,6 +7,7 @@ export const metadata: Metadata = {
   title: "Free Mortgage Calculator – Estimate Your Monthly Payment",
   description: "Estimate your US mortgage payment with property taxes, homeowners insurance, PMI, HOA, and extra payments. Explore your amortization schedule and state tax estimates.",
   alternates: { canonical: "/" },
+  openGraph: { type: "website", url: "/", siteName: "US Mortgage Calculator", title: "Free Mortgage Calculator – Estimate Your Monthly Payment", description: "Estimate your US mortgage payment with property taxes, homeowners insurance, PMI, HOA, and extra payments." },
 };
 const calculators = [
   { href: "/mortgage-calculator-with-taxes-and-insurance/", title: "Mortgage Calculator with Taxes and Insurance", description: "Estimate PITI and your broader monthly housing cost." },

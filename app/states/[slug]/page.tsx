@@ -21,7 +21,7 @@ export default async function StatePage({params}:{params:Promise<{slug:string}>}
     {q:"Does this estimate include PMI and closing costs?",a:"This basic estimate does not include private mortgage insurance, closing costs, utilities, maintenance, or other optional charges. Add these separately when comparing affordability."}
   ];
   const faqSchema={"@context":"https://schema.org","@type":"FAQPage","mainEntity":faqs.map(f=>({"@type":"Question",name:f.q,acceptedAnswer:{"@type":"Answer",text:f.a}}))};
-  const pageSchema={"@context":"https://schema.org","@type":"WebPage",name:`${s.name} Mortgage Calculator`,description:`Mortgage payment calculator for homebuyers in ${s.name}.`,about:{"@type":"AdministrativeArea",name:s.name},dateModified:"2026-12-15"};
+  const pageSchema={"@context":"https://schema.org","@type":"WebPage",name:`${s.name} Mortgage Calculator`,description:`Mortgage payment calculator for homebuyers in ${s.name}.`,about:{"@type":"AdministrativeArea",name:s.name}};
   const breadcrumbSchema={"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem",position:1,name:"Home",item:`${siteUrl}/`},{"@type":"ListItem",position:2,name:"State calculators",item:`${siteUrl}/states/`},{"@type":"ListItem",position:3,name:`${s.name} Mortgage Calculator`,item:`${siteUrl}/states/${s.slug}/`}]};
   return <main className="container">
     <nav className="breadcrumbs" aria-label="Breadcrumb"><Link href="/">Home</Link><span>/</span><Link href="/states/">State calculators</Link><span>/</span><span>{s.name}</span></nav>
