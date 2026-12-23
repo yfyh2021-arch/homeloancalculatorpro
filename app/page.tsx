@@ -70,6 +70,13 @@ export default function Home() {
           ))}
         </div>
       </section>
+      <section className="content-section">
+        <h2>Learn about mortgages</h2>
+        <p className="muted">Understand the numbers behind your monthly payment with practical mortgage guides and worked examples.</p>
+        <div className="related-calculators">
+          <Link className="related-calculator-card" href="/mortgage-guides/"><strong>Explore US mortgage guides</strong><span>Learn about payment calculations, extra principal payments, property taxes, PITI, and PMI.</span></Link>
+        </div>
+      </section>
       <section className="state-directory">
         <h2>Choose your state</h2>
         <p className="muted">Open a state calculator for localized homeownership cost guidance.</p>
