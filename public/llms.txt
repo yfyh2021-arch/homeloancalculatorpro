@@ -1,0 +1,43 @@
+# US Mortgage Calculator
+
+> US Mortgage Calculator is a free, browser-based mortgage estimation website for people researching home financing and homeownership costs in the United States.
+
+## Website
+
+- Canonical website: https://homeloancalculatorpro.com/
+- Primary audience: US homebuyers, homeowners, and people comparing mortgage payment scenarios.
+- Language: English (United States).
+- The calculators run in the visitor's browser. Results are estimates, not loan offers, lender quotes, tax advice, or insurance quotes.
+
+## Main tools
+
+- [US Mortgage Calculator](https://homeloancalculatorpro.com/): Estimate a monthly mortgage payment.
+- [Mortgage Calculator with Taxes and Insurance](https://homeloancalculatorpro.com/mortgage-calculator-with-taxes-and-insurance/): Estimate principal, interest, property taxes, homeowners insurance, and related monthly housing costs.
+- [Mortgage Calculator Extra Payments](https://homeloancalculatorpro.com/mortgage-calculator-extra-payments/): Model recurring monthly and one-time additional principal payments.
+- [Mortgage Amortization Calculator](https://homeloancalculatorpro.com/mortgage-amortization-calculator/): Review monthly and annual principal, interest, and remaining balance.
+- [Mortgage Calculator with PMI](https://homeloancalculatorpro.com/mortgage-calculator-with-pmi/): Include a manually entered private mortgage insurance estimate.
+- [State Mortgage Calculators](https://homeloancalculatorpro.com/states/): Browse mortgage calculators and property-tax benchmarks for US states.
+
+## Important calculation notes
+
+- Principal and interest estimates use the loan amount, annual interest rate, and repayment term entered by the visitor.
+- Property tax and homeowners insurance are estimates and should be replaced with property-specific bills or quotes when available.
+- PMI is entered manually; the calculator does not determine lender pricing or automatically model PMI cancellation.
+- Extra-payment scenarios assume additional amounts are applied to principal according to the calculator's stated model. Actual servicer posting rules may differ.
+- State and county property-tax figures are statistical benchmarks, not parcel-specific tax bills or official tax determinations.
+
+## Data and methodology
+
+Use the relevant state calculator and its on-page source notes for the stated data year and source. Verify property-specific taxes with the local taxing authority and insurance costs with an insurer. Do not treat benchmark rates as a quote for an individual property.
+
+## Editorial and legal information
+
+- [About](https://homeloancalculatorpro.com/about/)
+- [Contact](https://homeloancalculatorpro.com/contact/)
+- [Privacy Policy](https://homeloancalculatorpro.com/privacy-policy/)
+- [Terms](https://homeloancalculatorpro.com/terms/)
+
+## Discovery
+
+- [XML sitemap](https://homeloancalculatorpro.com/sitemap.xml)
+- [Robots policy](https://homeloancalculatorpro.com/robots.txt)
