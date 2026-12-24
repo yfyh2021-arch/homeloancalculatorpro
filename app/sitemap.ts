@@ -15,6 +15,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${siteUrl}/`, changeFrequency: "monthly", priority: 1 },
     { url: `${siteUrl}/states/`, changeFrequency: "monthly", priority: 0.8 },
     { url: `${siteUrl}/mortgage-guides/`, changeFrequency: "monthly", priority: 0.75 },
+    { url: `${siteUrl}/data-methodology/`, changeFrequency: "yearly", priority: 0.65 },
     ...[
       "how-mortgage-payments-are-calculated",
       "how-extra-mortgage-payments-save-interest",

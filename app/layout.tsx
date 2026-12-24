@@ -54,6 +54,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
               <Link href="/#calculator">Mortgage calculator</Link>
               <Link href="/mortgage-calculator-with-taxes-and-insurance/">Taxes &amp; insurance</Link>
               <Link href="/mortgage-guides/">Mortgage guides</Link>
+              <Link href="/data-methodology/">Data &amp; methodology</Link>
               <Link href="/about/">About</Link>
             </nav>
           </div>
@@ -71,6 +72,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
               <Link href="/states/">All states</Link>
               <Link href="/mortgage-calculator-with-taxes-and-insurance/">Taxes &amp; insurance</Link>
               <Link href="/mortgage-guides/">Mortgage guides</Link>
+              <Link href="/data-methodology/">Data &amp; methodology</Link>
               <Link href="/mortgage-calculator-extra-payments/">Extra payments</Link>
               <Link href="/mortgage-amortization-calculator/">Amortization</Link>
               <Link href="/mortgage-calculator-with-pmi/">PMI calculator</Link>

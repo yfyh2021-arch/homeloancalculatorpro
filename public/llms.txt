@@ -17,6 +17,7 @@
 - [Mortgage Amortization Calculator](https://homeloancalculatorpro.com/mortgage-amortization-calculator/): Review monthly and annual principal, interest, and remaining balance.
 - [Mortgage Calculator with PMI](https://homeloancalculatorpro.com/mortgage-calculator-with-pmi/): Include a manually entered private mortgage insurance estimate.
 - [State Mortgage Calculators](https://homeloancalculatorpro.com/states/): Browse mortgage calculators and property-tax benchmarks for US states.
+- [Data Sources & Calculation Methodology](https://homeloancalculatorpro.com/data-methodology/): Review formulas, data vintages, source links, assumptions, and limitations.
 
 ## Important calculation notes
 
@@ -30,8 +31,17 @@
 
 Use the relevant state calculator and its on-page source notes for the stated data year and source. Verify property-specific taxes with the local taxing authority and insurance costs with an insurer. Do not treat benchmark rates as a quote for an individual property.
 
+## Data provenance and limitations
+
+- State property-tax benchmarks identify the 2024 data year; the effective-rate source is Tax Foundation analysis of Census ACS data, and median taxes paid are from ACS 2024 5-year table B25103.
+- County lookup values use a 2020–2024 ACS 5-year dataset compiled by Property Tax County. The planning ratio is median taxes paid divided by median owner-occupied home value; it is not an official county tax rate or parcel-specific tax calculation.
+- The county dataset requires attribution to [Property Tax County](https://propertytaxcounty.com/data/).
+- Visitors should verify actual property taxes with the local assessor or treasurer and insurance costs with an insurer.
+- The calculators provide estimates based on user inputs, not lender quotes or guaranteed payment amounts.
+
 ## Editorial and legal information
 
+- [Data Sources & Calculation Methodology](https://homeloancalculatorpro.com/data-methodology/)
 - [About](https://homeloancalculatorpro.com/about/)
 - [Contact](https://homeloancalculatorpro.com/contact/)
 - [Privacy Policy](https://homeloancalculatorpro.com/privacy-policy/)
